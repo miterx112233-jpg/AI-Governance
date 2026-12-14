@@ -1,0 +1,45 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-xl: 1.266rem; --text-2xl: 1.424rem; --text-3xl: 1.802rem;
+  --text-display-s: 2.25rem; --text-display: 2.75rem; --text-section: 1.424rem; --text-title: 1.125rem; --text-lead: 1.125rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1280px; --gutter: 40px; --gap-columns: 24px; --section-gap-s: 64px; --section-gap: 96px; --section-gap-l: 128px;
+  --nav-height: 64px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Surfaces and ink, as the brief specifies them */
+  --color-paper: #F9FAFB;
+  --color-surface: #FFFFFF;
+  --color-paper-2: #F2F4F5;
+  --color-paper-3: #E9EDEC;
+  --color-ink: #0F2926;
+  --color-ink-2: #475569;
+  --color-muted: #5F6B7A;
+  --color-rule: #E5E7EB;
+  --color-rule-strong: #CBD2D9;
+  --color-field-edge: #848F9C;
+  --color-accent: #0F2926;
+  --color-accent-hover: #1C3F3A;
+  --color-accent-ink: #FFFFFF;
+  --color-accent-wash: #EAF1EF;
+  --color-focus: #2B6B62;
+  --color-error: #991B1B;
+  --color-success: #15803D;
+
+  /* Muted semantic risk colours: text on its own wash */
+  --color-risk-minimal: #15803D; --color-risk-minimal-bg: #F0FDF4;
+  --color-risk-limited: #B45309; --color-risk-limited-bg: #FFFBEB;
+  --color-risk-high: #C2410C; --color-risk-high-bg: #FFF7ED;
+  --color-risk-unacceptable: #991B1B; --color-risk-unacceptable-bg: #FEF2F2;
+
+  --font-display: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-document: "IBM Plex Sans Thai", "Leelawadee UI", Tahoma, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --radius-card: 10px; --radius-input: 8px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px rgb(15 41 38 / 0.04), 0 1px 1px rgb(15 41 38 / 0.03);
+  --shadow-sheet: 0 1px 3px rgb(15 41 38 / 0.06), 0 12px 32px rgb(15 41 38 / 0.06);
+  --tracking-display: 0;
+}

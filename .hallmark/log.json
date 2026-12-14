@@ -1,0 +1,31 @@
+[
+ {
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "brand",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "split: headline and actions left, the live risk ledger right",
+  "nav": "sticky top bar, wordmark, four-step indicator, demo action",
+  "footer": "one ruled line: product name and the legal disclaimer",
+  "imagery": "product built (the risk ledger), no photographs",
+  "photos": [],
+  "entry": "landing",
+  "fingerprint": "bento dashboard + stepper + split A4 generator",
+  "sections": [
+   "landing hero",
+   "framework strip",
+   "three-step ledger",
+   "assessment stepper",
+   "dashboard bento",
+   "policy split-screen"
+  ],
+  "signature": "the risk ledger: radar beside itemised flags with grounded legal citations",
+  "waived": [
+   "23",
+   "74"
+  ],
+  "prompt": "AI Risk Classification & Governance Toolkit for Thai Tech-Enabled SMEs",
+  "date": "2026-12-14",
+  "mode": "build"
+ }
+]
